@@ -54,6 +54,7 @@ function App() {
       return;
     }
 
+    console.log("Supabase Data:", data);
 
     const coffee = {};
     const tea = {};
