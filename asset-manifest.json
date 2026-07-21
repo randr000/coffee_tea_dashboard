@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/coffee_tea_dashboard/static/css/main.e8dcdb5f.css",
+    "main.js": "/coffee_tea_dashboard/static/js/main.07aef9bc.js",
+    "static/js/453.9667ab2e.chunk.js": "/coffee_tea_dashboard/static/js/453.9667ab2e.chunk.js",
+    "index.html": "/coffee_tea_dashboard/index.html",
+    "main.e8dcdb5f.css.map": "/coffee_tea_dashboard/static/css/main.e8dcdb5f.css.map",
+    "main.07aef9bc.js.map": "/coffee_tea_dashboard/static/js/main.07aef9bc.js.map",
+    "453.9667ab2e.chunk.js.map": "/coffee_tea_dashboard/static/js/453.9667ab2e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e8dcdb5f.css",
+    "static/js/main.07aef9bc.js"
+  ]
+}
